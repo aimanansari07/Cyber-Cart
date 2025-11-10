@@ -1,0 +1,15 @@
+// tsconfig.seed.json
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "module": "CommonJS",
+    "allowImportingTsExtensions": true
+  },
+  "ts-node": {
+    "compilerOptions": {
+      "module": "CommonJS"
+    },
+    "esm": true
+  },
+  "include": ["seed.ts"]
+}

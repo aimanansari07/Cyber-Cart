@@ -1,0 +1,180 @@
+/* src/app/(pages)/cart/CartPage.module.css */
+
+.emptyCart {
+  text-align: center;
+  padding: 5rem 1rem;
+}
+
+.emptyCart h1 {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.shoppingButton {
+  display: inline-block;
+  margin-top: 1.5rem;
+  background-color: #06b6d4;
+  color: white;
+  font-weight: bold;
+  padding: 0.75rem 2rem;
+  border-radius: 6px;
+  transition: background-color 0.2s;
+}
+
+.shoppingButton:hover {
+  background-color: #0891b2;
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 2rem;
+}
+
+.layoutGrid {
+  display: grid;
+  gap: 2rem;
+}
+
+@media (min-width: 1024px) {
+  .layoutGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.cartItems {
+  grid-column: span 1 / span 1;
+}
+
+@media (min-width: 1024px) {
+  .cartItems {
+    grid-column: span 2 / span 2;
+  }
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  border-top: 1px solid #374151;
+  border-bottom: 1px solid #374151;
+}
+
+.listItem {
+  display: flex;
+  padding: 1.5rem 0;
+  border-bottom: 1px solid #374151;
+}
+.list .listItem:last-child {
+  border-bottom: none;
+}
+
+.imageContainer {
+  width: 6rem;
+  height: 6rem;
+  flex-shrink: 0;
+  overflow: hidden;
+  border-radius: 6px;
+  border: 1px solid #374151;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.itemDetails {
+  margin-left: 1rem;
+  flex: 1 1 0%;
+  display: flex;
+  flex-direction: column;
+}
+
+.itemHeader {
+  display: flex;
+  justify-content: space-between;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.itemActions {
+  display: flex;
+  flex: 1 1 0%;
+  align-items: flex-end;
+  justify-content: space-between;
+  font-size: 0.875rem;
+}
+
+.quantityControl {
+  display: flex;
+  align-items: center;
+  border: 1px solid #4b5563;
+  border-radius: 6px;
+}
+
+.quantityControl button {
+  padding: 0.25rem 0.5rem;
+  background: none;
+  border: none;
+  color: #d1d5db;
+  cursor: pointer;
+}
+
+.quantityControl p {
+  padding: 0 0.75rem;
+  margin: 0;
+}
+
+.removeButton {
+  font-weight: 500;
+  color: #ef4444;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+.removeButton:hover {
+  color: #f87171;
+}
+
+.summaryBox {
+  border: 1px solid #374151;
+  border-radius: 8px;
+  padding: 1.5rem;
+  background-color: #1f2937;
+}
+
+.summaryBox h2 {
+  font-size: 1.25rem;
+  font-weight: 500;
+  margin: 0;
+}
+
+.summaryLine {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 1rem;
+}
+
+.summaryTotal {
+  border-top: 1px solid #374151;
+  padding-top: 1rem;
+}
+
+.checkoutButton {
+  width: 100%;
+  margin-top: 1.5rem;
+  background-color: #0891b2;
+  color: white;
+  padding: 0.75rem 1rem;
+  border-radius: 6px;
+  border: none;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.checkoutButton:hover {
+  background-color: #06b6d4;
+}

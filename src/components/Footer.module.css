@@ -1,0 +1,70 @@
+/* src/components/Footer.module.css */
+.footer {
+  background-color: #1f2937; /* Gray 800 */
+  border-top: 1px solid #374151; /* Gray 700 */
+  padding: 3rem 0;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2rem;
+}
+
+.column h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: white;
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.links li {
+  margin-bottom: 0.5rem;
+}
+
+.links a {
+  color: #9ca3af; /* Gray 400 */
+  transition: color 0.2s;
+}
+
+.links a:hover {
+  color: #22d3ee; /* Cyan 400 */
+}
+
+.bottomBar {
+  margin-top: 3rem;
+  padding-top: 2rem;
+  border-top: 1px solid #374151; /* Gray 700 */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.copyright {
+  font-size: 0.875rem;
+  color: #9ca3af; /* Gray 400 */
+}
+
+.socials {
+  display: flex;
+  gap: 1rem;
+}
+
+.socials a {
+  color: #9ca3af; /* Gray 400 */
+  transition: color 0.2s;
+}
+
+.socials a:hover {
+  color: white;
+}
